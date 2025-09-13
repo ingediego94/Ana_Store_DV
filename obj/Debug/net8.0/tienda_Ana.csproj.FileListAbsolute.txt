@@ -1,0 +1,14 @@
+F:\Programacion\RIWI\tienda_Ana\bin\Debug\net8.0\tienda_Ana.exe
+F:\Programacion\RIWI\tienda_Ana\bin\Debug\net8.0\tienda_Ana.deps.json
+F:\Programacion\RIWI\tienda_Ana\bin\Debug\net8.0\tienda_Ana.runtimeconfig.json
+F:\Programacion\RIWI\tienda_Ana\bin\Debug\net8.0\tienda_Ana.dll
+F:\Programacion\RIWI\tienda_Ana\bin\Debug\net8.0\tienda_Ana.pdb
+F:\Programacion\RIWI\tienda_Ana\obj\Debug\net8.0\tienda_Ana.GeneratedMSBuildEditorConfig.editorconfig
+F:\Programacion\RIWI\tienda_Ana\obj\Debug\net8.0\tienda_Ana.AssemblyInfoInputs.cache
+F:\Programacion\RIWI\tienda_Ana\obj\Debug\net8.0\tienda_Ana.AssemblyInfo.cs
+F:\Programacion\RIWI\tienda_Ana\obj\Debug\net8.0\tienda_Ana.csproj.CoreCompileInputs.cache
+F:\Programacion\RIWI\tienda_Ana\obj\Debug\net8.0\tienda_Ana.dll
+F:\Programacion\RIWI\tienda_Ana\obj\Debug\net8.0\refint\tienda_Ana.dll
+F:\Programacion\RIWI\tienda_Ana\obj\Debug\net8.0\tienda_Ana.pdb
+F:\Programacion\RIWI\tienda_Ana\obj\Debug\net8.0\tienda_Ana.genruntimeconfig.cache
+F:\Programacion\RIWI\tienda_Ana\obj\Debug\net8.0\ref\tienda_Ana.dll
